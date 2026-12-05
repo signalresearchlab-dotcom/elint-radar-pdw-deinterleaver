@@ -1,0 +1,46 @@
+{
+  "receiver_architecture": "Channelized Sub-Band STFT-CFAR + Cross-Channel NMS + Intra-Pulse AMC",
+  "capture_fs_hz": 20000000.0,
+  "ground_truth_pulses": 125,
+  "blindly_detected_pulses": 140,
+  "matched_pulses": 121,
+  "median_toa_error_ns": 21.0,
+  "deinterleaved_emitters": {
+    "LFM_Chirp": {
+      "pulse_count": 69,
+      "mean_fc_mhz": -1.241,
+      "mean_pw_us": 7.117,
+      "mean_snr_db": 20.74,
+      "mean_pri_us": 72.35,
+      "pri_std_us": 40.51,
+      "pri_type": "Jittered_PRI"
+    },
+    "Barker13_BPSK": {
+      "pulse_count": 37,
+      "mean_fc_mhz": 2.989,
+      "mean_pw_us": 5.389,
+      "mean_snr_db": 18.12,
+      "mean_pri_us": 136.66,
+      "pri_std_us": 112.85,
+      "pri_type": "Jittered_PRI"
+    },
+    "QPSK_Burst": {
+      "pulse_count": 24,
+      "mean_fc_mhz": 6.293,
+      "mean_pw_us": 14.979,
+      "mean_snr_db": 16.88,
+      "mean_pri_us": 210.21,
+      "pri_std_us": 62.58,
+      "pri_type": "Jittered_PRI"
+    },
+    "Unmodulated_CW": {
+      "pulse_count": 10,
+      "mean_fc_mhz": 5.954,
+      "mean_pw_us": 4.745,
+      "mean_snr_db": 13.81,
+      "mean_pri_us": 490.42,
+      "pri_std_us": 452.0,
+      "pri_type": "Jittered_PRI"
+    }
+  }
+}
