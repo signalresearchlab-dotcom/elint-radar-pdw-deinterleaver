@@ -16,3 +16,11 @@ An industrial-grade **Electronic Intelligence (ELINT) & Electronic Support Measu
 * `tests/test_elint_engine.py` — Automated unit tests verifying TOA nanosecond precision and CDIF histogram integrity.
 * `results/elint_pdw_cdif_dashboard.png` — 4-panel IF spectrogram, PRI trajectories, CDIF harmonics & PDW cluster plot.
 * `results/extracted_pdw_table.csv` & `results/elint_forensics_report.json` — Complete extracted Pulse Descriptor Word table & emitter report.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
