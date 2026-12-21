@@ -27,4 +27,4 @@ An industrial-grade **Electronic Intelligence (ELINT) & Electronic Support Measu
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/elint-radar-pdw-deinterleaver/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
